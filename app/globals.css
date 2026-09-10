@@ -3,8 +3,8 @@
 @tailwind utilities;
 
 :root {
-  --background: #161210;
-  --foreground: #F0EDE8;
+  --background: #170506;
+  --foreground: #FBF6F3;
 }
 
 html {
@@ -18,7 +18,7 @@ body {
 
 /* Remove default focus outline, add custom */
 *:focus-visible {
-  outline: 2px solid #D4920C;
+  outline: 2px solid #8C0F2A;
   outline-offset: 2px;
 }
 
@@ -27,10 +27,10 @@ body {
   width: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #1C1812;
+  background: #200609;
 }
 ::-webkit-scrollbar-thumb {
-  background: #D4920C;
+  background: #8C0F2A;
   border-radius: 0;
 }
 

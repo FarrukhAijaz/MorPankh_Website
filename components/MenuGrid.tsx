@@ -12,13 +12,13 @@ const CATEGORIES: { value: FilterCat; label: string }[] = [
   { value: 'roadside-bites',    label: 'Roadside Bites' },
   { value: 'signatures',        label: "Morpankh's Signatures" },
   { value: 'flame-junction',    label: 'Flame Junction' },
+  { value: 'veg-corner',        label: 'Veg Corner' },
   { value: 'tandoor-express',   label: 'Tandoor Express' },
   { value: 'thaali-deals',      label: 'Thaali Deals' },
   { value: 'weekend-breakfast', label: 'Weekend Breakfast' },
   { value: 'weekend-thaali',    label: 'Weekend Thaali' },
-  { value: 'heritage-sweets',   label: 'Heritage Sweets' },
+  { value: 'meetha-finish',     label: 'Meetha Finish' },
   { value: 'drinks',            label: 'Drinks' },
-  { value: 'brainy-bites',      label: 'Brainy Bites' },
 ];
 
 export default function MenuGrid() {

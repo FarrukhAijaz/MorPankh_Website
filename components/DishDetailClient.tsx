@@ -10,13 +10,13 @@ const CATEGORY_LABELS: Record<string, string> = {
   'roadside-bites':   'Roadside Bites',
   'signatures':       "Morpankh's Signatures",
   'flame-junction':   'Flame Junction',
+  'veg-corner':       'Veg Corner',
   'tandoor-express':  'Tandoor Express',
   'thaali-deals':     'Special Thaali Deals',
   'weekend-breakfast':'Weekend Breakfast',
   'weekend-thaali':   'Weekend Thaali',
-  'heritage-sweets':  'Heritage Sweets',
+  'meetha-finish':    'Meetha Finish',
   'drinks':           'Drinks',
-  'brainy-bites':     'Brainy Bites',
 };
 
 interface DishDetailClientProps {

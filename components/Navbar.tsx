@@ -23,7 +23,7 @@ export default function Navbar() {
       <header className="relative shadow-md">
 
         {/* ── Logo Banner — full-width, covers panel, warm overlay ── */}
-        <div className="w-full relative overflow-hidden border-b-2 border-orange/50 bg-[#100E0C]">
+        <div className="w-full relative overflow-hidden border-b-2 border-orange/50 bg-navy">
           <Link href="/" className="block w-full">
             <Image
               src="/images/logo/MorPankh/logo-cropped.png"
@@ -34,8 +34,8 @@ export default function Navbar() {
               priority
             />
             {/* Dark vignette — kills stark white edges, blends into dark theme */}
-            <div className="absolute inset-0 bg-gradient-to-r from-[#100E0C]/60 via-transparent to-[#100E0C]/60 pointer-events-none" />
-            <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#100E0C]/30 pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-r from-navy/60 via-transparent to-navy/60 pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-navy/30 pointer-events-none" />
           </Link>
         </div>
 

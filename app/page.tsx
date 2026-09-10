@@ -27,19 +27,19 @@ const CATEGORY_LABELS: Record<string, string> = {
   'roadside-bites':    'Roadside Bites',
   'signatures':        "Morpankh's Signatures",
   'flame-junction':    'Flame Junction',
+  'veg-corner':        'Veg Corner',
   'tandoor-express':   'Tandoor Express',
   'thaali-deals':      'Thaali Deals',
   'weekend-breakfast': 'Weekend Breakfast',
   'weekend-thaali':    'Weekend Thaali',
-  'heritage-sweets':   'Heritage Sweets',
+  'meetha-finish':     'Meetha Finish',
   'drinks':            'Drinks',
-  'brainy-bites':      'Brainy Bites',
 };
 
 const ALL_CATEGORIES: MenuCategory[] = [
-  'roadside-bites', 'signatures', 'flame-junction', 'tandoor-express',
-  'thaali-deals', 'weekend-breakfast', 'weekend-thaali', 'heritage-sweets',
-  'drinks', 'brainy-bites',
+  'roadside-bites', 'signatures', 'flame-junction', 'veg-corner', 'tandoor-express',
+  'thaali-deals', 'weekend-breakfast', 'weekend-thaali', 'meetha-finish',
+  'drinks',
 ];
 
 function getDailySelections() {

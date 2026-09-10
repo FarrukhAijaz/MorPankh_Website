@@ -14,8 +14,8 @@ const contactDetails = [
   },
   {
     label: 'Phone',
-    value: '+90 507 515 86 51',
-    href: 'tel:+905075158651',
+    value: '+90 312 343 70 00',
+    href: 'tel:+903123437000',
   },
   {
     label: 'Email',
@@ -30,13 +30,13 @@ const contactDetails = [
 ];
 
 const hours = [
-  { day: 'Monday',    slots: ['10:00 – 23:00'] },
-  { day: 'Tuesday',   slots: ['10:00 – 23:00'] },
-  { day: 'Wednesday', slots: ['Closed'] },
-  { day: 'Thursday',  slots: ['10:00 – 23:00'] },
-  { day: 'Friday',    slots: ['10:00 – 23:00'] },
-  { day: 'Saturday',  slots: ['10:00 – 23:00'] },
-  { day: 'Sunday',    slots: ['10:00 – 23:00'] },
+  { day: 'Monday',    slots: ['12:30 – 21:30'] },
+  { day: 'Tuesday',   slots: ['Closed'] },
+  { day: 'Wednesday', slots: ['12:30 – 21:30'] },
+  { day: 'Thursday',  slots: ['12:30 – 21:30'] },
+  { day: 'Friday',    slots: ['13:30 – 21:30'] },
+  { day: 'Saturday',  slots: ['11:00 – 21:30'] },
+  { day: 'Sunday',    slots: ['11:00 – 21:30'] },
 ];
 
 export default function ContactPage() {
@@ -76,8 +76,8 @@ export default function ContactPage() {
             <div className="space-y-3">
               {hours.map(({ day, slots }) => (
                 <div key={day} className="flex justify-between items-baseline border-b border-gray-light/30 pb-3">
-                  <span className={`text-sm font-medium ${day === 'Wednesday' ? 'text-gray-mid' : 'text-white'}`}>{day}</span>
-                  <span className={`text-sm ${day === 'Wednesday' ? 'text-orange' : 'text-gray-mid'}`}>{slots[0]}</span>
+                  <span className={`text-sm font-medium ${day === 'Tuesday' ? 'text-gray-mid' : 'text-white'}`}>{day}</span>
+                  <span className={`text-sm ${day === 'Tuesday' ? 'text-orange' : 'text-gray-mid'}`}>{slots[0]}</span>
                 </div>
               ))}
             </div>
