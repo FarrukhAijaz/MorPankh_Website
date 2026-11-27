@@ -1058,17 +1058,26 @@ MAILTO: mailto:info@hamarimehfil.pk
 SECTION: Opening Hours
 ────────────────────────────────────────────────────────────────────────────────
 
-HOURS: Monday – Friday
-- Breakfast  7:00 – 11:00
-- Lunch      11:30 – 15:30
-- Dinner     18:00 – 23:00
+HOURS: Monday
+- 11:30 AM – 9 PM
 
-HOURS: Saturday – Sunday
-- Breakfast  7:00 – 13:00
-- Dinner     17:00 – 23:30
+HOURS: Tuesday
+- Closed
 
-HOURS: Public Holidays
-- 10:00 – 22:00 (Continuous)
+HOURS: Wednesday
+- 11:30 AM – 9 PM
+
+HOURS: Thursday
+- 11:30 AM – 9 PM
+
+HOURS: Friday
+- 1:30 PM – 9:30 PM
+
+HOURS: Saturday
+- 11 AM – 9:30 PM
+
+HOURS: Sunday
+- 11 AM – 9:30 PM
 
 ----
 

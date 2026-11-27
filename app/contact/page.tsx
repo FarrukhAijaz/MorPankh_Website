@@ -30,13 +30,13 @@ const contactDetails = [
 ];
 
 const hours = [
-  { day: 'Monday',    slots: ['12:30 – 21:30'] },
+  { day: 'Monday',    slots: ['11:30 AM – 9 PM'] },
   { day: 'Tuesday',   slots: ['Closed'] },
-  { day: 'Wednesday', slots: ['12:30 – 21:30'] },
-  { day: 'Thursday',  slots: ['12:30 – 21:30'] },
-  { day: 'Friday',    slots: ['13:30 – 21:30'] },
-  { day: 'Saturday',  slots: ['11:00 – 21:30'] },
-  { day: 'Sunday',    slots: ['11:00 – 21:30'] },
+  { day: 'Wednesday', slots: ['11:30 AM – 9 PM'] },
+  { day: 'Thursday',  slots: ['11:30 AM – 9 PM'] },
+  { day: 'Friday',    slots: ['1:30 PM – 9:30 PM'] },
+  { day: 'Saturday',  slots: ['11 AM – 9:30 PM'] },
+  { day: 'Sunday',    slots: ['11 AM – 9:30 PM'] },
 ];
 
 export default function ContactPage() {

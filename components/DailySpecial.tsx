@@ -11,7 +11,7 @@ interface DailySpecialProps {
 
 export default function DailySpecial({ dish }: DailySpecialProps) {
   return (
-    <section className="bg-cream py-24 lg:py-32 overflow-hidden">
+    <section className="bg-fawn py-24 lg:py-32 overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
